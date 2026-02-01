@@ -5,3 +5,6 @@ DisplayHud를 플레이어의 화면에 표시하려면 spawn을 필수적으로
 ```{_d}.spawn(player,"test")```<br>
 player는 허드를 표시할 대상, "test"는 이 허드의 id입니다
 
+```set {_d} to DisplayHud.getHud(plaeyr,"test")```
+로 허드를 다시 가져올 수 있고,
+
