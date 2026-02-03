@@ -43,6 +43,9 @@ z는 대부분의 상황에서 1로 고정해도 무방합니다<br>
 
 <img width="500" height="1000" alt="image" src="https://github.com/user-attachments/assets/432acdac-24e9-41ef-a973-05852791bd2a" />
 
+<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/2f223e64-f7e9-43ca-bc1f-61363a796c60" />
+
+
 **CENTER LEFT RIGHT UNALIGNED** 가 존재합니다
 ```
 {_d}.setAlignment(DisplayHud.HudAlignment.LEFT)
